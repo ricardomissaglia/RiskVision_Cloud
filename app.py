@@ -121,6 +121,3 @@ elif page == "📈 Relatórios":
     render_reports_view(pid, pname)
 elif page == "🗂️ Projetos":
     render_projects_view()
-
-
-#.\.venv\Scripts\Activate.ps1
