@@ -1,0 +1,1082 @@
+{
+  "project": {
+    "name": "Migração ERP Microsiga",
+    "number": "1.0",
+    "last_update": "2006-12-11"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "Organização"
+    },
+    {
+      "id": 2,
+      "name": "Sponsors e Parceiros da Área de Negócios"
+    },
+    {
+      "id": 3,
+      "name": "Produto"
+    },
+    {
+      "id": 4,
+      "name": "Parâmetros do Projeto"
+    },
+    {
+      "id": 5,
+      "name": "Fornecedores"
+    },
+    {
+      "id": 6,
+      "name": "Recursos da Equipe do Projeto"
+    },
+    {
+      "id": 7,
+      "name": "Tecnologia e Infra-estrutura"
+    },
+    {
+      "id": 8,
+      "name": "Entregas do Projeto (Desenvolvimento, Conversão e Implementação)"
+    },
+    {
+      "id": 9,
+      "name": "Gerenciamento do Projeto"
+    },
+    {
+      "id": 10,
+      "name": "Manutenção e Suporte"
+    },
+    {
+      "id": 11,
+      "name": "Outros"
+    }
+  ],
+  "risks": [
+    {
+      "code": "1.01",
+      "category_id": 1,
+      "name": "Estabilidade da Organização",
+      "low": "Pouca ou nenhuma mudança esperada no gerenciamento ou na estrutura da organização",
+      "medium": "É esperada alguma mudança no gerenciamento ou na estrutura da organização",
+      "high": "O gerenciamento ou a estrutura da organização está em processo de mudanças ",
+      "mitigation": "a) Autorizar o Gerente de Projeto a tomar decisões independente das mudanças organizacionais;\nb) Aumentar o tempo total do projeto em x%;\nc) Preparar, e manter atualizada, uma apresentação de alto nível sobre o projeto: escopo,  planejamento, cronograma compromissado;\nd) Adicionar tempo/esforço/duração para resumir/instruir os interessados em cada nova mudança organizacional."
+    },
+    {
+      "code": "1.02",
+      "category_id": 1,
+      "name": "Papéis e Responsabilidades da Organização",
+      "low": "Todos os indivíduos da organização entendem os seus próprios papéis e responsabilidades e também os papéis e responsabilidades dos outros membros da organização",
+      "medium": "Os indivíduos entendem seus próprios papéis e responsabilidades, mas não tem certeza sobre as responsabilidades de outras áreas",
+      "high": "Muitos indivíduos na organização não tem consciência de quem é responsável por muitas das atividades",
+      "mitigation": "a) Definir papéis que serão aplicados apenas ao projeto;\nb) Planejar uma tarefa visando a revisão das definições com todas as equipes participantes e seus gerentes; \nc) Elaborar um plano de comunicação com o time do projeto, donos, membros do Comitê Executivo; etc.\nd) Reservar tempo para preparar e apresentar uma instrução sobre os papéis e responsabilidades da equipe do projeto;\ne) Conquistar a concordância e o compromisso para realizar papéis e/ou designar papéis quando necessário."
+    },
+    {
+      "code": "1.03",
+      "category_id": 1,
+      "name": "Políticas e Normas",
+      "low": "As Políticas e Normas desenvolvidas são bem definidas e cuidadosamente seguidas",
+      "medium": "As Políticas e Normas desenvolvidas são fracas e/ou  não são cuidadosamente seguidas",
+      "high": "Não existem políticas ou normas, ou elas são mal definidas, e/ou não usadas ",
+      "mitigation": "a) Desenvolver Políticas e Normas que serão utilizadas no projeto;\nb) Revisões de Qualidade e Revisões periódicas do projeto pela Área de Negócios;                                    c) Definir nível de aderência às Políticas e Normas e se necessário criar um plano de adesão.                                                                      "
+    },
+    {
+      "code": "1.04",
+      "category_id": 1,
+      "name": "Suporte da Alta Gerência",
+      "low": "Fortemente comprometida com o sucesso do projeto",
+      "medium": "Algum comprometimento, não total",
+      "high": "Pouco ou nenhum suporte",
+      "mitigation": "a) Participação da Gerência nas reuniões do Comitê Executivo;\nb) Obter apoio de um consultor para ajudar no projeto;\nc) Criar um Comitê Executivo;\nd) Garantir o esforço contínuo para envolver a Gerência através de reuniões, comunicações e aprovações."
+    },
+    {
+      "code": "2.01",
+      "category_id": 2,
+      "name": "Participação do Sponsor do Projeto",
+      "low": "O Sponsor do Projeto está identificado, comprometido e entusiasmado com o projeto, e tem influência sobre os usuários",
+      "medium": "O Sponsor do Projeto está identificado, mas apresenta postura passiva",
+      "high": "O Sponsor do Projeto não é conhecido",
+      "mitigation": "a) O Sponsor nem sempre atua, não por passividades, mas por estar envolvido em muitas tarefas. Será necessário sinalizar a importância de sua atuação no projeto."
+    },
+    {
+      "code": "2.02",
+      "category_id": 2,
+      "name": "Autoridade para tomada de decisões",
+      "low": "Os usuários participantes têm total autoridade para a tomada de decisões críticas em tempo hábil",
+      "medium": "Os usuários participantes têm autoridade limitada na tomada de decisões críticas em tempo hábil",
+      "high": "Os usuários participantes não têm autoridade para a tomada de decisões críticas quanto ao projeto",
+      "mitigation": "a) Criar um comitê responsável pela análise e decisão dos tópicos principais do projeto;               b) Acionar níveis superiores na organização através do Sponsor."
+    },
+    {
+      "code": "2.03",
+      "category_id": 2,
+      "name": "Envolvimento dos Usuários",
+      "low": "Usuários fortemente envolvidos com a equipe de projeto, fornecendo importantes informações para o projeto",
+      "medium": "Os usuários realizam papéis menores. Impacto moderado no sistema.",
+      "high": "Mínimo ou nenhum envolvimento do usuário;",
+      "mitigation": "a) Contratar um recurso externo com experiência similar à dos usuários;\nb) Identificar os membros da equipe do projeto o quanto antes;\nc) Planejar as reuniões de status;\nd) Identificar o Líder de Projeto de Negócios;\ne) Trabalhar com o usuário para identificar as necessidades de envolvimento e faça o planejamento para agendar sua participação;\nf) Obter aprovação da Área Usuária."
+    },
+    {
+      "code": "2.04",
+      "category_id": 2,
+      "name": "Áreas de Negócio Envolvidas",
+      "low": "O projeto atende apenas uma área de negócio",
+      "medium": "O projeto atende duas áreas de negócio",
+      "high": "O projeto atende acima de duas áreas de negócio",
+      "mitigation": "a) Manter, via comunicação especial a ser criada, informes detalhados e específicos para cada Área de Negócio envolvida;                                                                                                                             b) Solicitar, via Sponsor, reuniões de esclarecimento e/ou alinhamento."
+    },
+    {
+      "code": "2.05",
+      "category_id": 2,
+      "name": "Experiência dos Usuários",
+      "low": "Usuários com grande experiência em projetos similares; possuem idéias específicas sobre a forma de obtenção das necessidades do projeto",
+      "medium": "Usuários com experiência em projetos similares e possuem as necessidades na mente.",
+      "high": "Usuários não possuem experiência prévia em projetos similares; incerteza de como as necessidades serão obtidas.",
+      "mitigation": "a) Adicionar um recurso da organização que seja responsável pelo trabalho lado a lado com os usuários, ajudando-os com suas atividades;\nb) Priorizar todas as iniciativas com os stakeholders;\nc) Treinar os usuários;\nd) Contratar consultores;\ne) Aumentar a equipe alocada no DDP (Documento de Definição de Projeto);\nf) Angariar suporte de especialistas internos e externos na nova tecnologia;\ng) Planejar sessões de ajuda aos usuários para fornecer o entendimento inicial e obter a confiança dos mesmos. Verificar a necessidade de sessões adicionais durante o projeto;\nh) Fazer uma reserva para planejar as ações necessárias;\ni) Fazer um workshop com os usuários e/ou uma apresentação do fornecedor à equipe do projeto."
+    },
+    {
+      "code": "2.06",
+      "category_id": 2,
+      "name": "Aceite dos Usuários",
+      "low": "Usuários estão de acordo com os conceitos e detalhes do sistema;",
+      "medium": "Usuários aceitam muitos dos conceitos e detalhes do sistema; ",
+      "high": "Usuários não aceitam quaisquer conceitos ou detalhes do sistema",
+      "mitigation": "a) Obter aprovação dos Usuários de Negócio;                                                                                                 b) Obter a participação dos usuários em todas as etapas do projeto."
+    },
+    {
+      "code": "2.07",
+      "category_id": 2,
+      "name": "Necessidade de Treinamento dos Usuários",
+      "low": "As necessidades de treinamento dos usuários estão consideradas; plano de treinamento elaborado ou treinamento sendo realizado.",
+      "medium": "As necessidades de treinamento dos usuários estão consideradas; nenhum treinamento iniciado ainda; plano de treinamento elaborado em desenvolvimento. ",
+      "high": "Necessidades não identificadas ou não endereçadas. ",
+      "mitigation": "a) Consultar os bancos parceiros para determinar as necessidades de treinamento; \nb) Incluir necessidade de treinamento no DDP (Documento de Definição de Projeto); \nc) Desenvolver o treinamento;\nd) Adicionar recurso/duração ao DDP para trabalhar em conjunto com os usuários para a conclusão dos planos;\ne) Obter o acordo da Área de Negócios para desenvolver um plano de treinamento futuro."
+    },
+    {
+      "code": "3.01",
+      "category_id": 3,
+      "name": "Conhecimento das Regras de Negócio",
+      "low": "Toda a equipe tem conhecimento das regras de negócio",
+      "medium": "Somente parte da equipe tem conhecimento das regras de negócio",
+      "high": "Ninguém possui conhecimento das regras de negócio",
+      "mitigation": "a) Avaliar a equipe freqüentemente;                                                                                                                         b) Disseminar informações através da distribuição de procedimentos existentes e treinamento informal dos envolvidos;                                                                                                                    c) Criar fórum exclusivo para rever estratégia e aumentar o grau de conhecimento da equipe."
+    },
+    {
+      "code": "3.02",
+      "category_id": 3,
+      "name": "Influência da tecnologia no Produto",
+      "low": "A tecnologia selecionada tem sido utilizada a algum tempo",
+      "medium": "O projeto não está evoluindo positivamente, para influenciar a compra ou desenvolvimento de uma nova tecnologia",
+      "high": "O projeto está sendo executado de forma a mostrar uma nova tecnologia ou como argumento para trazer uma nova tecnologia para a organização",
+      "mitigation": "a) Elaborar orçamento para adequar avaliação de alternativas;                                                                                     \nb) Replanejar com tecnologia padrão;\nc) Documentar riscos do novo produto;                                                                                                                d) Estudar, planejar e acompanhar detalhadamente a implantação de uma nova tecnologia;\n"
+    },
+    {
+      "code": "3.03",
+      "category_id": 3,
+      "name": "Abrangência, clareza e estabilidade dos requisitos",
+      "low": "Os requisitos estão completamente especificados; claramente escritos; pouca ou nenhuma mudança esperada.",
+      "medium": "Alguns requisitos estão incompletos ou não suficientemente claros; algumas mudanças são esperadas",
+      "high": "Alguns requisitos ainda estão somente na cabeça dos usuários; mudanças freqüentes; conjunto mínimo de requerimentos ainda não definido",
+      "mitigation": "a) Realizar o piloto utilizando componentes menores;                                                                                   b) Revisar os pilotos com os usuários antes de prosseguir;\nc) Revisar os requisitos do projeto antes de prosseguir (incluindo as aprovações);\nd) Manter um rígido controle de mudanças; \ne) Incorporar tempo e dinheiro ao budget para permitir a avaliação das alternativas adequadas ;\nf) Revisar o conteúdo do DDP periodicamente;\ng) Fechar acordo para o uso de baseline com um mínimo de mudanças;\nh) Planejar os checkpoints e prever tempo para replanejamento e retrabalho."
+    },
+    {
+      "code": "3.04",
+      "category_id": 3,
+      "name": "Definição da Arquitetura do Projeto",
+      "low": "Interfaces bem definidas; projeto bem entendido",
+      "medium": "Falta de clareza no projeto, ou alguns aspectos do projeto ainda não decididos ",
+      "high": "As interfaces ainda não estão bem definidas ou controladas; sujeitas à alterações",
+      "mitigation": "a) Modularizar o sistema e desenvolver os componentes conforme definição;\nb) Elaborar uma estratégia de testes das interfaces através de tarefas separadas e posteriormente efetuar um teste integrado com revisão/aprovação dos responsáveis;                                                        c) Criar testes individuais e de integração entre os componentes."
+    },
+    {
+      "code": "3.05",
+      "category_id": 3,
+      "name": "Dependências de outros Sistemas/Projetos",
+      "low": "As dependências de outros software e de outras partes do sistema estão claramente definidas (hardware; mudanças no processo; documentação; etc)",
+      "medium": "Algumas partes do sistema estão bem entendidas e planejadas; outras partes ainda não foram bem compreendidas",
+      "high": "Nenhuma visão clara de como o sistema completo irá operar (indefinições; falta de documentação)",
+      "mitigation": "a) Prever tempo e esforço para tarefas de integração e testes;\nb) Identificar os impactos;\nc) Comunicar todos os stakeholders;\nd) Envolver todas as interfaces conforme a necessidade. Incluir no DDP;                                            e) Adequar os sistemas predecessores."
+    },
+    {
+      "code": "3.06",
+      "category_id": 3,
+      "name": "Projetos dependentes deste Projeto",
+      "low": "Não existem projetos dependentes deste projeto",
+      "medium": "Existe um projeto que depende do sucesso deste projeto",
+      "high": "Existem dois ou mais projetos que dependem deste projeto",
+      "mitigation": "a) Estabelecer junto às Áreas de Negócios, quais são os projetos que dependem da realização deste projeto. Esta informação deve ser freqüentemente revista;                                       b) Eventuais impasses deverão ser encaminhados à instâncias superiores pelo Sponsor do projeto, com alternativas de solução."
+    },
+    {
+      "code": "4.01",
+      "category_id": 4,
+      "name": "Prazos Estimados",
+      "low": "A data prevista para entrega é entendida como razoável pela equipe do projeto",
+      "medium": "A data prevista para a entrega está em parte definida por necessidades externas, como: lançamento do produto antes da concorrência; eventos como feiras; demonstrações de marketing e não necessariamente relacionada às estimativas técnicas",
+      "high": "A data prevista para a entrega está totalmente definida por necessidades externas, como: lançamento do produto antes da concorrência; eventos como feiras; demonstrações de marketing; pouca consideração foi dada às estimativas da equipe do projeto e/ou a data prevista preliminarmente não foi baseada no cronograma geral detalhado do projeto.",
+      "mitigation": "a) Reduzir escopo para atingir a data-alvo;                                                                                                            b) Rever a data alvo baseado no cronograma do projeto informado ao Comitê Executivo;\nc) Reduzir a funcionalidade a ser entregue;\nd) Adicionar mais staff;\ne) Aumentar a visibilidade para aceite dos riscos do negócio. Revisar escopo obtido após a redução;\nf) Identificar e priorizar a funcionalidade dos componentes;\ng) Congelar escopo;\nh) Autorizar horas-extras;                                                                                                                                                       i) Adicionar mais recursos humanos."
+    },
+    {
+      "code": "4.02",
+      "category_id": 4,
+      "name": "Tamanho do Projeto",
+      "low": "Pequeno; não complexo; facilmente decomposto em partes menores",
+      "medium": "Médio; complexidade moderada; pode ser decomposto em partes menores",
+      "high": "Grande; altamente complexo.",
+      "mitigation": "a) Decompor o projeto em partes menores;                                                                                                          b) Definir uma estratégia de comunicação e ajustar o cronograma para incluir comunicações regulares do desenvolvimento e das entregas;\nc) Garantir que qualquer perda na equipe do projeto possa ser substituída rapidamente;\nd) Prever tempo para treinamento/orientação de novos participantes para garantir a continuidade do projeto;                                                                                                                                          e) Obter mais recursos.\n"
+    },
+    {
+      "code": "4.03",
+      "category_id": 4,
+      "name": "Budget",
+      "low": "Budget suficiente alocado ao projeto",
+      "medium": "Budget alocado ao projeto é questionável devido à ampliação do escopo",
+      "high": "Existem dúvidas se o budget alocado é suficiente ou budget sujeito à mudanças sem aviso",
+      "mitigation": "a) Utilizar ferramentas e processos para estimativas;\nb) Adicionar tarefa para controlar as mudanças do processo assim que o plano exceder o budget previsto;\nc) Buscar opções de financiamento adicionais;\nd) Reduzir escopo;\ne) Desenvolver um plano de entrega incremental de forma que se o budget seja cortado, a parte entregue seja funcional;\nf) Revisar os custos regulares e praticar o controle dos custos ."
+    },
+    {
+      "code": "4.04",
+      "category_id": 4,
+      "name": "Cronograma",
+      "low": "Equipe do projeto concorda que cronograma é aceitável e pode ser cumprido no prazo estipulado",
+      "medium": "Equipe do projeto concorda que os prazos de uma fase do planejamento são muito agressivos e dificilmente serão cumpridos ",
+      "high": "Equipe do projeto concorda que duas ou mais fases do cronograma provavelmente não serão cumpridas nos prazos estipulados",
+      "mitigation": "a) Contratar recursos adicionais;\nb) Revisar o plano para algo que seja factível;                                                                                                 c) Desenvolver e validar o cronograma com todos os envolvidos;                                                                   d) Manter rígido controle sobre o cronograma;                                                                                           e) Criar mecanismos que permitam a rápida tomada de ações corretivas."
+    },
+    {
+      "code": "4.05",
+      "category_id": 4,
+      "name": "Localização da Equipe do Projeto",
+      "low": "A equipe do projeto estará localizada em um único local",
+      "medium": "A equipe do projeto estará localizada em dois ou três locais diferentes",
+      "high": "A equipe do projeto estará localizada em mais de três locais diferentes",
+      "mitigation": "a) Na medida do possível, viabilizar a concentração dos trabalhos em um mesmo local;                                                                                                               b) Realizar reuniões semanais para minimizar o problema;                                                                     c) Prever infra-estrutura para realizar áudio ou vídeo conferência;                                                                                                                                                 d) Planejar o deslocamento de parte da equipe para o local principal do projeto durante sua realização, parcial ou total."
+    },
+    {
+      "code": "4.06",
+      "category_id": 4,
+      "name": "Produtos Entregues pelo Projeto",
+      "low": "Os produtos a serem entregues pelo projeto estão bem definidos",
+      "medium": "Os produtos a serem entregues pelo projeto estão definidos de forma macro (sem detalhamento)",
+      "high": "Os produtos a serem entregues pelo projeto carecem de definições consistentes ou estas inexistem",
+      "mitigation": "a) Definir claramente quais são os deliverables para cada etapa do projeto. As alterações devem estar registradas e a área usuária deverá ser informada sobre o impacto no projeto, considerando os prazos e custos envolvidos."
+    },
+    {
+      "code": "5.01",
+      "category_id": 5,
+      "name": "Novo Fornecedor",
+      "low": "Fornecedor já prestou serviços no passado e/ou possui experiência considerável",
+      "medium": "Pequenos trabalhos foram feitos com o fornecedor no passado",
+      "high": "Nenhum relacionamento anterior foi mantido com o fornecedor",
+      "mitigation": "a) Conduzir reuniões de acompanhamento mais freqüentes e insistir que as mesmas gerem atas ou relatórios de status;\nb) Verificar as referências;\nc) Prever a investigação do fornecedor através do gerenciamento de compras/contratos;\nd) Incluir no contrato cláusulas de penalidades para áreas críticas ao sucesso do projeto/pós implementação;\ne) Utilizar rígido gerenciamento de projeto e monitoração aos componentes do fornecedor."
+    },
+    {
+      "code": "5.02",
+      "category_id": 5,
+      "name": "Competência do Fornecedor",
+      "low": "O fornecedor tem um bom entendimento do que está tentando ser feito para acompanhar e/ou prover metodologia para a entrega da solução.",
+      "medium": "O fornecedor tem um entendimento conceitual de nossas metas e/ou é flexível em fazer as entregas previstas na metodologia",
+      "high": "O fornecedor não tem o conhecimento necessário específico para o projeto e/ou possui processos inconsistentes. ",
+      "mitigation": "a) Envolver a área de compras corporativa;\nb) Guiar a obtenção detalhada dos requisitos sugeridos por Compras;\nc) Selecionar fornecedores alternativos, e solicitar propostas e apresentações;\nd) Incluir o representante do fornecedor como membro da equipe desde o início do projeto."
+    },
+    {
+      "code": "5.03",
+      "category_id": 5,
+      "name": "Suporte do Fornecedor",
+      "low": "Suporte completo a um preço razoável e dentro de um prazo adequado para atendimento",
+      "medium": "Suporte adequado ao preço contratado e tempo de resposta razoável",
+      "high": "Pouco ou nenhum suporte, alto custo, e/ou pobre tempo de resposta",
+      "mitigation": "a) Elaborar um contrato bem estruturado;\nb) Definir datas para entregas, incluir cronogramas e custos. Incluir cláusulas de penalidade em caso de não cumprimento do contrato;\nc) Estabelecer um forte gerenciamento do contrato;\nd) Revisar o plano e o progresso regularmente e sinalizar o gerenciamento senior do projeto e do fornecedor;\ne) Realizar benchmarks com o contrato do fornecedor;\nf) Estabelecer Service Level Agreement com penalidades.\n"
+    },
+    {
+      "code": "6.01",
+      "category_id": 6,
+      "name": "Conflito na alocação dos recursos",
+      "low": "Os projetos compartilham os recursos sem nenhum conflito",
+      "medium": "Os projetos necessitam ser planejados cuidadosamente para utilizarem os mesmos recursos e evitarem os conflitos",
+      "high": "Os projetos às vezes necessitam dos mesmos recursos simultaneamente (ou competem pelo mesmo budget). ",
+      "mitigation": "a) Obter recursos dedicados para garantir o sucesso do projeto;\nb) Obter comprometimento dos recursos trabalhando no BankBoston através de priorização nos comitês, ou consultores externos;                                                                                                c) Manter rígido controle do cronograma do projeto.\n"
+    },
+    {
+      "code": "6.02",
+      "category_id": 6,
+      "name": "Conjunto de habilidades apropriadas",
+      "low": "Os recursos designados ao projeto possuem o conjunto de habilidades apropriado",
+      "medium": "Existem pequenos gaps entre o conjunto de habilidades da equipe com as necessárias",
+      "high": "Ausência de um conjunto de habilidades apropriadas para o projeto",
+      "mitigation": "a) Adicionar recursos;\nb) Treinar os recursos existentes;\nc) Negociar a participação dos recursos habilitados para completar as necessidades de qualificações do projeto;\nd) Revisar budget/cronograma para incluir treinamento e crescimento dos participantes do projeto;\n"
+    },
+    {
+      "code": "6.03",
+      "category_id": 6,
+      "name": "Equipes Externas x Internas",
+      "low": "O projeto é composto principalmente por recursos internos",
+      "medium": "Existem equipes internas e externas e/ou os papéis críticos são de responsabilidade de ambas equipes.",
+      "high": "Projeto totalmente dependente de recursos externos",
+      "mitigation": "a) Elaborar um contrato bem estruturado que garanta as entregas previstas pelo fornecedor;\nb) Agendar visitas freqüentes ao site do fornecedor;\nc) O gerenciamento do projeto deve ser intensivo.\n"
+    },
+    {
+      "code": "6.04",
+      "category_id": 6,
+      "name": "Alocação de Recursos Essenciais",
+      "low": "Todos os recursos essenciais estão suficientemente alocados ao projeto",
+      "medium": "Os recursos essenciais estão parcialmente alocados ao projeto",
+      "high": "Os recursos essenciais não estão alocados ao projeto",
+      "mitigation": "a) Negociar a alocação dos recursos essenciais com os gerentes responsáveis;                             b) Solicitar formalmente aos gerentes um relatório semanal de horas dedicadas pelos recursos essenciais;                                                                                                                                                     c) Caso não se consiga uma participação que atenda aos objetivos do projeto, buscar-se-á a complementação com recursos externos especializados."
+    },
+    {
+      "code": "6.05",
+      "category_id": 6,
+      "name": "Os integrantes da equipe já trabalharam juntos",
+      "low": "Todos os integrantes da equipe já trabalharam juntos anteriormente",
+      "medium": "Alguns integrantes já trabalharam juntos",
+      "high": "Os integrantes da equipe nunca trabalharam juntos",
+      "mitigation": "a) Realizar esforços para estabelecer um espírito de teamwork entre os participantes, através de estímulo à participação permanente e troca de informações/experiências;                                        b) A equipe deverá ser freqüentemente exposta a contatos com os usuários e ao próprio Sponsor, de forma a perceber o valor de sua participação no projeto"
+    },
+    {
+      "code": "7.01",
+      "category_id": 7,
+      "name": "Solução de Curto Prazo",
+      "low": "O projeto tem uma solução de curto prazo sem comprometer a perspectiva de solução a longo prazo",
+      "medium": "O projeto é focado na solução de curto prazo de um problema, sem ter um entendimento claro do que será necessário para uma solução de longo prazo",
+      "high": "A equipe do projeto tem sido orientada explicitamente para ignorar a perspectiva de solução de longo prazo, direcionando esforços para a entrega da solução de curto prazo",
+      "mitigation": "a) Os stakeholders do projeto devem entender que a solução é provisória;\nb) Identificar os riscos e as despesas do retrabalho e obter a aprovação da Área de Negócios;\nc) Determinar o esforço/duração/custos para desenvolver uma alternativa estrategicamente viável.\n"
+    },
+    {
+      "code": "7.02",
+      "category_id": 7,
+      "name": "Maturidade da Tecnologia",
+      "low": "Tecnologia tem sido usada a alguns anos",
+      "medium": "A tecnologia é bem entendida",
+      "high": "Nova tecnologia",
+      "mitigation": "a) Verificar as referências do fornecedor e dos Bancos concorrentes;\nb) Adequar o tempo alocado no DDP;\nc) Obter o suporte de especialistas internos e externos;\nd)  Prever tempo para estudo e testes;\ne) Fazer acordo com a Área de Negócios sobre o uso desta tecnologia;                                          f) estabelecer a estratégia de monitoramento;                                                                                               \n"
+    },
+    {
+      "code": "7.03",
+      "category_id": 7,
+      "name": "Plataforma de Hardware",
+      "low": "O hardware existente será utilizado; Estabilidade no ambiente; Nenhuma alteração prevista; Capacidade suficiente.",
+      "medium": "Algumas alterações em andamento, mas controladas",
+      "high": "Necessidade de novo ambiente. Necessidade de compra e instalação de um novo hardware",
+      "mitigation": "a) Garantir que os recursos corretos participem das decisões;\nb) Reservar um período adicional para teste do novo hardware;\nc) Solicitar a revisão e comprometimento de Capacity Planning, Rede, Serviços LAN e serviços de campo."
+    },
+    {
+      "code": "7.04",
+      "category_id": 7,
+      "name": "Rede",
+      "low": "Não há necessidade de novas linhas ou dispositivos",
+      "medium": "Número mínimo de novas conexões, com aprovação da área responsável (Infra-estrutura)",
+      "high": "Nova arquitetura - necessidade de revisão pela área responsável (Arquitetura)",
+      "mitigation": "a) Obter o envolvimento desde o início do projeto;\nb) Obter comprometimento da equipe de Infra-estrutura para nomear um representante para participar do projeto."
+    },
+    {
+      "code": "7.05",
+      "category_id": 7,
+      "name": "Disponibilidade de Recursos Tecnológicos",
+      "low": "Quanto à tecnologia para desenvolvimento de soluções, a disponibilidade de hardware e software é plena para o time do projeto",
+      "medium": "Quanto à tecnologia para desenvolvimento de soluções, o software e hardware ainda não estão disponíveis",
+      "high": "Quanto à tecnologia para desenvolvimento de soluções, a disponibilidade de hardware e software não está prevista ou há necessidade de treinamento para todo o time",
+      "mitigation": "a) Acompanhar o plano de aquisição, instalação e configuração do hardware e software necessário para o projeto;                                                                                                                                            b) Fazer constante acompanhamento dos recursos disponíveis para os desenvolvedores (hardware e software);                                                                                                                                                c) Pesquisar as opções de novas tecnologias oferecidas pelo mercado;"
+    },
+    {
+      "code": "7.06",
+      "category_id": 7,
+      "name": "Habilidades da Equipe com a Tecnologia utilizada",
+      "low": "Toda a equipe tem o conhecimento relativo à tecnologia necessária para o projeto ",
+      "medium": "Alguns membros do time possuem experiência e conhecimento da tecnologia necessária para o projeto, mas muito precisam de treinamento",
+      "high": "A equipe não dispõe de conhecimento prático ou apenas conhecimento teórico da tecnologia necessária para o projeto",
+      "mitigation": "a) Incorporar especialista no assunto (externo);                                                                                                                 b) Adquirir e compartilhar literatura especializada;                                                                                             c) Fazer o Plano de Treinamento necessário para os participantes do projeto;                                       d) Contratar fornecedores externos para as entregas imediatas e também para transferência de know-how."
+    },
+    {
+      "code": "8.01",
+      "category_id": 8,
+      "name": "Impacto no Serviço do Cliente",
+      "low": "Exige poucas mudanças no serviço do cliente",
+      "medium": "Exige pequenas mudanças no serviço do cliente",
+      "high": "Exige grandes mudanças na abordagem e oferta no serviço dos clientes",
+      "mitigation": "a) Documentar novos procedimentos de serviço;\nb) Incluir no teste de aceite;\nc) Desenvolver planos cuidadosos com Área de Negócios: para identificar novas necessidades do processo; para construir e monitorar mudanças; para desenvolver treinamento e instrução para o staff de negócios;                                                                                                                     d) Promover o envolvimento do Cliente em todas as etapas do Projeto;"
+    },
+    {
+      "code": "8.02",
+      "category_id": 8,
+      "name": "Necessidade de Migração de Dados",
+      "low": "Pouco ou nenhum dado será migrado",
+      "medium": "Muitos dados devem ser migrados, entretanto existem boas descrições sobre a estrutura e uso dos dados ",
+      "high": "Muitos dados devem ser migrados; existem vários tipos de base de dados e as descrições não estão bem definidas",
+      "mitigation": "a) Requisitos sólidos e estáveis; \nb) Boa documentação; \nc) Planejar a conversão no início do projeto;\nd) Desenvolver um plano de retirada viável;\ne) Reservar tempo para resolução de possíveis problemas; \nf) Construir planos sólidos de migração de dados\ng) Planejar atividades apropriadas no plano (exemplo: definição de dados; mapeamento dos dados; planos de conversão; desenvolvimento do script de teste de conversão para tratar dos esforços de conversão;\nh) Reservar tempo e esforços para novas descobertas;"
+    },
+    {
+      "code": "8.03",
+      "category_id": 8,
+      "name": "Processo de Definição dos Compromissos",
+      "low": "Alterações nos compromissos assumidos no escopo, conteúdo e prazos são revisados e aprovados por todos os responsáveis",
+      "medium": "Alterações nos compromissos assumidos são comunicadas a todos os envolvidos",
+      "high": "Alterações nos compromissos assumidos são feitas sem a revisão ou envolvimento da equipe",
+      "mitigation": "a) Aumentar a frequência de revisão do planejamento para os produtos prestes a serem entregues;                                                                                                                                                                        b) Efetuar reuniões semanais de acompanhamento do projeto;                                                            c) Enviar aos sponsors do projeto os relatórios periódicos do progresso do mesmo.\n"
+    },
+    {
+      "code": "8.04",
+      "category_id": 8,
+      "name": "Desenvolvimento da Documentação",
+      "low": "A documentação de processos, sistemas ou procedimentos, necessária à execução do projeto está completa e atualizada",
+      "medium": "Pelo menos 75% da documentação de processos, sistemas ou procedimentos, necessária à execução do projeto existe e está atualizada",
+      "high": "Menos de 75% da documentação de processos, sistemas ou procedimentos, necessária à execução do projeto existe ou não está atualizada",
+      "mitigation": "a) Completar os documentos técnicos do projeto;\nb) Recrutar membros da equipe de suporte da aplicação para auxiliar na elaboração da documentação."
+    },
+    {
+      "code": "9.01",
+      "category_id": 9,
+      "name": "Uso de Técnicas de Gerenciamento de Projetos",
+      "low": "Planejamento e monitoração do produto e dos processos",
+      "medium": "Necessidade de aprimoramento no planejamento e monitoração do projeto",
+      "high": "Planejamento ou monitoração fracos ou inexistentes",
+      "mitigation": "a) Assegurar a revisão do projeto;                                                                                                                               b) Trabalhar com Gerente(s) de Projeto(s) focando o cumprimento dos prazos e monitorando a entrega e a qualidade dos produtos do projeto;                                                                           c) Efetuar reuniões semanais de acompanhamento do projeto;                                                                                                     d) Enviar aos Sponsors do projeto os relatórios periódicos do progresso do mesmo."
+    },
+    {
+      "code": "9.02",
+      "category_id": 9,
+      "name": "Regime de Alocação do Gerente do Projeto",
+      "low": "A alocação do gerente de projeto é full time",
+      "medium": "A alocação do gerente de projeto é de pelo menos 50%",
+      "high": "A alocação do gerente de projeto é inferior a 50%",
+      "mitigation": "a) Manter a Base de Conhecimento do Projeto, organizada e atualizada, para um claro e rápido entendimento da situação do projeto;                                                                                                  b) Manter o rígido controle sobre o cronograma do projeto;"
+    },
+    {
+      "code": "9.03",
+      "category_id": 9,
+      "name": "Experiência do Gerente do Projeto",
+      "low": "O Gerente do Projeto gerenciou três ou mais projetos com porte no mínimo similar a este projeto",
+      "medium": "O Gerente do Projeto gerenciou um ou mais projetos com porte no mínimo similar a este projeto",
+      "high": "O Gerente do Projeto não tem experiência no gerenciamento de projetos com porte similar a este projeto",
+      "mitigation": "a) O Gerente do Projeto deverá manter-se atualizado através da leitura de material específico sobre os assuntos relacionados ao projeto e trocando informações com a equipe técnica especializada até o nível necessário para não prejudicar o gerenciamento."
+    },
+    {
+      "code": "9.04",
+      "category_id": 9,
+      "name": "Utilização de Metodologias",
+      "low": "Serão utilizadas metodologias formais e consagradas. ",
+      "medium": "Serão aplicadas práticas e padrões informais",
+      "high": "Não há previsão de utilização de Metodologias",
+      "mitigation": "a) Divulgar para a equipe a importância da utilização das Metodologias;                                                                                                       b) Garantir que toda a equipe externa seja informada sobre o conteúdo das metodologias utilizadas no projeto;                                                                                                                                                  c) Disseminar as técnicas de Gerenciamento de Projeto."
+    },
+    {
+      "code": "9.05",
+      "category_id": 9,
+      "name": "Experiência no uso de Metodologias",
+      "low": "É completa, em todo ciclo de vida proposto pela metodologia",
+      "medium": "É parcial",
+      "high": "É a primeira vez que a metodologia será utilizada",
+      "mitigation": "a) Deve-se prever o treinamento dos participantes do projeto na utilização das metodologias utilizadas no projeto;"
+    },
+    {
+      "code": "9.06",
+      "category_id": 9,
+      "name": "Procedimentos para a Gestão da Qualidade",
+      "low": "Os procedimentos para a Gestão da Qualidade do projeto e de seus produtos estão definidos pelo gerente do projeto",
+      "medium": "Os procedimentos para a Gestão da Qualidade do projeto ainda estão sendo definidos",
+      "high": "Não existem procedimentos para a Gestão da Qualidade do projeto e de seus produtos",
+      "mitigation": "a) Elaborar, divulgar e praticar os procedimentos de Gestão da Qualidade do projeto."
+    },
+    {
+      "code": "9.07",
+      "category_id": 9,
+      "name": "Procedimentos para a Gestão do Escopo",
+      "low": "Os procedimentos para a Gestão do Escopo do projeto e de seus produtos estão definidos pelo gerente do projeto",
+      "medium": "Os procedimentos para a Gestão do Escopo do projeto ainda estão sendo definidos",
+      "high": "Não existem procedimentos para a Gestão do Escopo do projeto",
+      "mitigation": "a) Elaborar, divulgar e praticar os procedimentos de Gestão do Escopo do projeto."
+    },
+    {
+      "code": "10.01",
+      "category_id": 10,
+      "name": "Complexidade do Sistema",
+      "low": "Sistema estruturalmente manutenível (baixa complexidade medida ou projetada)",
+      "medium": "Certos aspectos dificultam a manutenção (média complexidade)",
+      "high": "Manutenção extremamente difícil (alta complexidade)",
+      "mitigation": "a) Exigir documentação detalhada das funções no DDP;\nb) Quebra do sistema em diversos componentes;\nc) Garantir que os recursos estão adequadamente treinados;\nd) Documentar tudo;\ne) Listar as ajudas previstas pelo fornecedor;\nf) Rever/reexaminar o projeto em componentes menos complexos antes do início da construção;\ng) Incorporar tempo e esforço no desenvolvimento do projeto para cuidadosamente documentar o projeto/solução e fazer que a documentação seja facilmente disponibilizada para consulta e atualização da equipe de manutenção e para as equipes de revisão do produto. "
+    },
+    {
+      "code": "10.02",
+      "category_id": 10,
+      "name": "Equipe de Suporte",
+      "low": "Disponível; com experiência; em quantidade suficiente",
+      "medium": "Ausência de especialistas em algumas áreas",
+      "high": "Ausência de especialistas em várias áreas",
+      "mitigation": "a) Obter treinamento;                                                                                                                                                 b) Desenvolver todas as habilidades necessárias à equipe;\nc) Desenvolver documentação e roteiro de treinamento."
+    },
+    {
+      "code": "10.03",
+      "category_id": 10,
+      "name": "Dependência no conhecimento de um único especialista",
+      "low": "Equipe de várias pessoas suportam cada área especialista e existem backups pessoais disponíveis em cada área",
+      "medium": "Algumas áreas especialistas são representadas por uma única pessoa e algumas áreas possuem backups pessoais disponíveis",
+      "high": "Várias, ou todas as áreas especialistas são representadas por uma única pessoa.Não existem backups pessoais disponíveis.",
+      "mitigation": "a) Designar outro recurso para ser 'sombra' do especialista;\nb) Treinamento;\nc) Orientação;\nd) Transferência de conhecimento, planos de sucessão;\ne) Desenvolver um plano de evolução do staff e estimar a despesa para desenvolver um backup do especialista;\nf) Ter um backup interno;\ng) Processo de elaboração da documentação para terceirizar o suporte."
+    },
+    {
+      "code": "11.01",
+      "category_id": 11,
+      "name": "Cadastro manual",
+      "low": "",
+      "medium": "",
+      "high": "",
+      "mitigation": ""
+    },
+    {
+      "code": "11.02",
+      "category_id": 11,
+      "name": "Processo de geração do Score PJ",
+      "low": "",
+      "medium": "",
+      "high": "",
+      "mitigation": ""
+    },
+    {
+      "code": "11.03",
+      "category_id": 11,
+      "name": "Risco adicional a definir",
+      "low": "",
+      "medium": "",
+      "high": "",
+      "mitigation": ""
+    }
+  ],
+  "diagnoses": {
+    "1.01": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Médio",
+      "score": 1,
+      "notes": ""
+    },
+    "1.02": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "1.03": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "1.04": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "2.01": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "2.02": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "2.03": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "2.04": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "2.05": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "2.06": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "2.07": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "3.01": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "3.02": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "3.03": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "3.04": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "3.05": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "3.06": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "4.01": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "4.02": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "4.03": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "4.04": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "4.05": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "4.06": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "5.01": {
+      "probability": null,
+      "impact": null,
+      "rating": null,
+      "score": null,
+      "notes": ""
+    },
+    "5.02": {
+      "probability": null,
+      "impact": null,
+      "rating": null,
+      "score": null,
+      "notes": ""
+    },
+    "5.03": {
+      "probability": null,
+      "impact": null,
+      "rating": null,
+      "score": null,
+      "notes": ""
+    },
+    "6.01": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "6.02": {
+      "probability": 2,
+      "impact": 2,
+      "rating": "Baixo",
+      "score": 4,
+      "notes": ""
+    },
+    "6.03": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "6.04": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Médio",
+      "score": 1,
+      "notes": ""
+    },
+    "6.05": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "7.01": {
+      "probability": 1,
+      "impact": 2,
+      "rating": "Médio",
+      "score": 2,
+      "notes": ""
+    },
+    "7.02": {
+      "probability": 1,
+      "impact": 2,
+      "rating": "Baixo",
+      "score": 2,
+      "notes": ""
+    },
+    "7.03": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "7.04": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "7.05": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "7.06": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "8.01": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "8.02": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "8.03": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "8.04": {
+      "probability": 3,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 3,
+      "notes": ""
+    },
+    "9.01": {
+      "probability": 2,
+      "impact": 2,
+      "rating": "Médio",
+      "score": 4,
+      "notes": ""
+    },
+    "9.02": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Médio",
+      "score": 1,
+      "notes": ""
+    },
+    "9.03": {
+      "probability": 1,
+      "impact": 3,
+      "rating": "Baixo",
+      "score": 3,
+      "notes": ""
+    },
+    "9.04": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "9.05": {
+      "probability": 2,
+      "impact": 1,
+      "rating": "Médio",
+      "score": 2,
+      "notes": ""
+    },
+    "9.06": {
+      "probability": 1,
+      "impact": 3,
+      "rating": "Médio",
+      "score": 3,
+      "notes": ""
+    },
+    "9.07": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "10.01": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "10.02": {
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
+      "notes": ""
+    },
+    "10.03": {
+      "probability": 2,
+      "impact": 2,
+      "rating": "Baixo",
+      "score": 4,
+      "notes": ""
+    },
+    "11.01": {
+      "probability": 2,
+      "impact": 3,
+      "rating": null,
+      "score": 6,
+      "notes": ""
+    },
+    "11.02": {
+      "probability": 2,
+      "impact": 3,
+      "rating": null,
+      "score": 6,
+      "notes": ""
+    },
+    "11.03": {
+      "probability": null,
+      "impact": null,
+      "rating": null,
+      "score": null,
+      "notes": ""
+    },
+    "1.73": {
+      "probability": null,
+      "impact": null,
+      "rating": null,
+      "score": null,
+      "notes": ""
+    }
+  },
+  "plans": [
+    {
+      "code": "1.01",
+      "strategy": "Risco aceito — nenhuma ação",
+      "description": "",
+      "responsible": "",
+      "status": "Pendente",
+      "history": ""
+    },
+    {
+      "code": "1.02",
+      "strategy": "Risco aceito — nenhuma ação",
+      "description": "",
+      "responsible": "",
+      "status": "Pendente",
+      "history": ""
+    },
+    {
+      "code": "1.03",
+      "strategy": "Risco aceito — nenhuma ação",
+      "description": "",
+      "responsible": "",
+      "status": "Pendente",
+      "history": ""
+    },
+    {
+      "code": "1.04",
+      "strategy": "Risco aceito — nenhuma ação",
+      "description": "",
+      "responsible": "",
+      "status": "Pendente",
+      "history": ""
+    },
+    {
+      "code": "2.01",
+      "strategy": "Risco aceito — nenhuma ação",
+      "description": "",
+      "responsible": "",
+      "status": "Pendente",
+      "history": ""
+    },
+    {
+      "code": "2.02",
+      "strategy": "Risco aceito — nenhuma ação",
+      "description": "",
+      "responsible": "",
+      "status": "Pendente",
+      "history": ""
+    },
+    {
+      "code": "2.03",
+      "strategy": "Risco aceito — nenhuma ação",
+      "description": "",
+      "responsible": "",
+      "status": "Pendente",
+      "history": ""
+    },
+    {
+      "code": "2.04",
+      "strategy": "Risco aceito — nenhuma ação",
+      "description": "",
+      "responsible": "",
+      "status": "Pendente",
+      "history": ""
+    },
+    {
+      "code": "2.05",
+      "strategy": "Risco aceito — nenhuma ação",
+      "description": "",
+      "responsible": "",
+      "status": "Pendente",
+      "history": ""
+    },
+    {
+      "code": "2.06",
+      "strategy": "Risco aceito — nenhuma ação",
+      "description": "",
+      "responsible": "",
+      "status": "Pendente",
+      "history": ""
+    },
+    {
+      "code": "2.07",
+      "strategy": "Risco aceito — nenhuma ação",
+      "description": "",
+      "responsible": "",
+      "status": "Pendente",
+      "history": ""
+    },
+    {
+      "code": "4.04",
+      "strategy": "Ação registrada na planilha",
+      "description": "A fase V -  busca batch do score Serasa está em atraso e o usuário ciente do problema, portanto , o processo atual continuará sendo executado.",
+      "responsible": "",
+      "status": "Pendente",
+      "history": ""
+    },
+    {
+      "code": "6.02",
+      "strategy": "Ação registrada na planilha",
+      "description": "Mudança no cronograma inicial e alteração na data de entrega.",
+      "responsible": "",
+      "status": "Pendente",
+      "history": ""
+    },
+    {
+      "code": "9.01",
+      "strategy": "Ação registrada na planilha",
+      "description": "Alteração no gerente do projeto",
+      "responsible": "",
+      "status": "Pendente",
+      "history": ""
+    },
+    {
+      "code": "9.03",
+      "strategy": "Ação registrada na planilha",
+      "description": "Alteração no Gerente Projeto",
+      "responsible": "",
+      "status": "Pendente",
+      "history": ""
+    },
+    {
+      "code": "9.06",
+      "strategy": "Ação registrada na planilha",
+      "description": "Alteração no Gerente Projeto",
+      "responsible": "",
+      "status": "Pendente",
+      "history": ""
+    },
+    {
+      "code": "10.03",
+      "strategy": "Ação registrada na planilha",
+      "description": "Alterar o prazo de entrega ou contração de um especialista",
+      "responsible": "",
+      "status": "Pendente",
+      "history": ""
+    },
+    {
+      "code": "11.01",
+      "strategy": "Mitigação não possível",
+      "description": "Recadastrado dos dados",
+      "responsible": "",
+      "status": "Pendente",
+      "history": ""
+    },
+    {
+      "code": "11.02",
+      "strategy": "Mitigação não possível",
+      "description": "Envio da dados novamente",
+      "responsible": "",
+      "status": "Pendente",
+      "history": ""
+    }
+  ]
+}
