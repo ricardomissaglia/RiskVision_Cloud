@@ -1,8 +1,8 @@
 {
   "project": {
-    "name": "Migração ERP Microsiga",
-    "number": "1.0",
-    "last_update": "2006-12-11"
+    "name": "Migração Cloud - Exemplo para IA (Cliente: IA)",
+    "number": "2.0",
+    "last_update": "2026-12-11"
   },
   "categories": [
     {
@@ -536,13 +536,31 @@
       "medium": "",
       "high": "",
       "mitigation": ""
+    },
+    {
+      "code": "7.07",
+      "category_id": 7,
+      "name": "Dimensionamento Insuficiente (Capacity Planning) e Gargalo de Concorrência",
+      "low": "Capacidade computacional dimensionada com folga e validada por testes de carga.",
+      "medium": "Capacidade ajustada para carga média, mas sem validação para picos simultâneos.",
+      "high": "Proporção crítica de vCPU/RAM por usuário simultâneo, com alto risco de thrashing de memória e colapso sob concorrência.",
+      "mitigation": "a) Revisar urgente o dimensionamento (112 vCPUs e 896 GB RAM para 1,5M usuários = 0,00007 vCPU/usuário);\nb) Implementar cache distribuído e otimização de queries no PostgreSQL/MySQL;\nc) Executar testes de carga antes do Go-Live."
+    },
+    {
+      "code": "7.08",
+      "category_id": 7,
+      "name": "Indisponibilidade Multi-AZ e Perda/Sequestro de Dados (Ransomware)",
+      "low": "Arquitetura distribuída em múltiplas Zonas de Disponibilidade (HA 2x) com backups imutáveis (WORM) e geo-redundantes (GRS).",
+      "medium": "Redundância parcial apenas na camada de aplicação e backups sem bloqueio de exclusão.",
+      "high": "Ambiente crítico 24x7 concentrado em zona única e backups mutáveis expostos a ransomware.",
+      "mitigation": "a) Distribuir obrigatoriamente os 14 servidores e SGBD em Zonas de Disponibilidade distintas com Load Balancers redundantes (SLA 99,99%);\nb) Configurar retenção imutável WORM e armazenamento GRS para os 1000 GB de backup."
     }
   ],
   "diagnoses": {
     "1.01": {
       "probability": 1,
       "impact": 1,
-      "rating": "Médio",
+      "rating": "Baixo",
       "score": 1,
       "notes": ""
     },
@@ -554,11 +572,11 @@
       "notes": ""
     },
     "1.03": {
-      "probability": 1,
-      "impact": 1,
-      "rating": "Baixo",
-      "score": 1,
-      "notes": ""
+      "probability": 2,
+      "impact": 2,
+      "rating": "Médio",
+      "score": 4,
+      "notes": "GOVERNANÇA CLOUD: Necessidade de Azure Policy para bloquear SKUs superdimensionados, Tags obrigatórias de centro de custo e alertas de anomalia no Cost Management."
     },
     "1.04": {
       "probability": 1,
@@ -673,11 +691,11 @@
       "notes": ""
     },
     "4.03": {
-      "probability": 1,
-      "impact": 1,
-      "rating": "Baixo",
-      "score": 1,
-      "notes": ""
+      "probability": 3,
+      "impact": 3,
+      "rating": "Alto",
+      "score": 9,
+      "notes": "FINOPS: Operação 24x7 (730h/mês) estimada em R$ 52.937,62/mês no Azure (R$ 2,42M em 36 meses) vs R$ 37.513,97/mês no GCP. Risco de estouro sem Reserved Instances e risco cambial (base R$ 5,7449)."
     },
     "4.04": {
       "probability": 1,
@@ -701,24 +719,24 @@
       "notes": ""
     },
     "5.01": {
-      "probability": null,
-      "impact": null,
-      "rating": null,
-      "score": null,
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
       "notes": ""
     },
     "5.02": {
-      "probability": null,
-      "impact": null,
-      "rating": null,
-      "score": null,
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
       "notes": ""
     },
     "5.03": {
-      "probability": null,
-      "impact": null,
-      "rating": null,
-      "score": null,
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
       "notes": ""
     },
     "6.01": {
@@ -729,10 +747,10 @@
       "notes": ""
     },
     "6.02": {
-      "probability": 2,
-      "impact": 2,
+      "probability": 1,
+      "impact": 1,
       "rating": "Baixo",
-      "score": 4,
+      "score": 1,
       "notes": ""
     },
     "6.03": {
@@ -745,7 +763,7 @@
     "6.04": {
       "probability": 1,
       "impact": 1,
-      "rating": "Médio",
+      "rating": "Baixo",
       "score": 1,
       "notes": ""
     },
@@ -758,31 +776,31 @@
     },
     "7.01": {
       "probability": 1,
-      "impact": 2,
-      "rating": "Médio",
-      "score": 2,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
       "notes": ""
     },
     "7.02": {
       "probability": 1,
-      "impact": 2,
+      "impact": 1,
       "rating": "Baixo",
-      "score": 2,
+      "score": 1,
       "notes": ""
     },
     "7.03": {
-      "probability": 1,
-      "impact": 1,
-      "rating": "Baixo",
-      "score": 1,
-      "notes": ""
+      "probability": 2,
+      "impact": 2,
+      "rating": "Médio",
+      "score": 4,
+      "notes": "STORAGE & IOPS: Total de 6.000 GB (4000 GB Storage + 1000 GB Banco + 1000 GB Backup). Risco de provisionamento excedente de SSD Premium sem Lifecycle Management (Cool/Archive)."
     },
     "7.04": {
-      "probability": 1,
-      "impact": 1,
-      "rating": "Baixo",
-      "score": 1,
-      "notes": ""
+      "probability": 2,
+      "impact": 3,
+      "rating": "Médio",
+      "score": 6,
+      "notes": "REDE & EGRESS: Tráfego de saída de 2.000 GB/mês (2 TB/mês) pode gerar custos elevados de banda larga na origem sem CDN (Azure Front Door)."
     },
     "7.05": {
       "probability": 1,
@@ -806,11 +824,11 @@
       "notes": ""
     },
     "8.02": {
-      "probability": 1,
-      "impact": 1,
-      "rating": "Baixo",
-      "score": 1,
-      "notes": ""
+      "probability": 2,
+      "impact": 3,
+      "rating": "Médio",
+      "score": 6,
+      "notes": "MIGRAÇÃO DE DADOS: Migração de 1.000 GB de banco de dados (PostgreSQL / MySQL) e 4.000 GB de storage em ambiente de produção crítica 24x7."
     },
     "8.03": {
       "probability": 1,
@@ -820,31 +838,31 @@
       "notes": ""
     },
     "8.04": {
-      "probability": 3,
+      "probability": 1,
       "impact": 1,
       "rating": "Baixo",
-      "score": 3,
+      "score": 1,
       "notes": ""
     },
     "9.01": {
-      "probability": 2,
-      "impact": 2,
-      "rating": "Médio",
-      "score": 4,
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
       "notes": ""
     },
     "9.02": {
       "probability": 1,
       "impact": 1,
-      "rating": "Médio",
+      "rating": "Baixo",
       "score": 1,
       "notes": ""
     },
     "9.03": {
       "probability": 1,
-      "impact": 3,
+      "impact": 1,
       "rating": "Baixo",
-      "score": 3,
+      "score": 1,
       "notes": ""
     },
     "9.04": {
@@ -855,17 +873,17 @@
       "notes": ""
     },
     "9.05": {
-      "probability": 2,
+      "probability": 1,
       "impact": 1,
-      "rating": "Médio",
-      "score": 2,
+      "rating": "Baixo",
+      "score": 1,
       "notes": ""
     },
     "9.06": {
       "probability": 1,
-      "impact": 3,
-      "rating": "Médio",
-      "score": 3,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
       "notes": ""
     },
     "9.07": {
@@ -890,193 +908,111 @@
       "notes": ""
     },
     "10.03": {
-      "probability": 2,
-      "impact": 2,
+      "probability": 1,
+      "impact": 1,
       "rating": "Baixo",
-      "score": 4,
+      "score": 1,
       "notes": ""
     },
     "11.01": {
-      "probability": 2,
-      "impact": 3,
-      "rating": null,
-      "score": 6,
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
       "notes": ""
     },
     "11.02": {
-      "probability": 2,
-      "impact": 3,
-      "rating": null,
-      "score": 6,
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
       "notes": ""
     },
     "11.03": {
-      "probability": null,
-      "impact": null,
-      "rating": null,
-      "score": null,
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
       "notes": ""
     },
     "1.73": {
-      "probability": null,
-      "impact": null,
-      "rating": null,
-      "score": null,
+      "probability": 1,
+      "impact": 1,
+      "rating": "Baixo",
+      "score": 1,
       "notes": ""
+    },
+    "7.07": {
+      "probability": 3,
+      "impact": 3,
+      "rating": "Alto",
+      "score": 9,
+      "notes": "CRÍTICO (Parecer IA): 112 vCPUs e 896 GB RAM para 1.500.000 usuários simultâneos (0,00007 vCPU/usuário) colapsará sob concorrência real."
+    },
+    "7.08": {
+      "probability": 2,
+      "impact": 3,
+      "rating": "Alto",
+      "score": 6,
+      "notes": "ARQUITETURA & SEGURANÇA: Produção crítica 24x7 exige Multi-AZ (HA 2x) nos 14 servidores + banco e backup de 1000 GB com imutabilidade WORM e GRS contra ransomware."
     }
   },
   "plans": [
     {
-      "code": "1.01",
-      "strategy": "Risco aceito — nenhuma ação",
-      "description": "",
-      "responsible": "",
-      "status": "Pendente",
-      "history": ""
+      "code": "7.07",
+      "strategy": "Mitigar — Revisão de Arquitetura",
+      "description": "Revisar dimensionamento de 112 vCPUs / 896 GB RAM, implementar camada de cache e realizar teste de carga antes da virada.",
+      "responsible": "Arquiteto Cloud / DBA",
+      "status": "Em andamento",
+      "history": "[2026-12-11] Identificado gargalo severo no parecer técnico do Cloud Sizing & Cost Estimator."
     },
     {
-      "code": "1.02",
-      "strategy": "Risco aceito — nenhuma ação",
-      "description": "",
-      "responsible": "",
+      "code": "4.03",
+      "strategy": "Mitigar — Otimização FinOps",
+      "description": "Contratar Azure Reserved Instances / Savings Plans de 1 a 3 anos (economia estimada de 40% a 50% no TCO) e avaliar trava cambial.",
+      "responsible": "FinOps / Compras",
       "status": "Pendente",
-      "history": ""
+      "history": "[2026-12-11] Comparativo Multi-Cloud apontou diferença de R$ 15.423/mês entre Azure e GCP."
+    },
+    {
+      "code": "7.08",
+      "strategy": "Mitigar — Resiliência & Segurança",
+      "description": "Configurar deploy Multi-AZ nos 14 servidores e banco (SLA 99,99%) e habilitar cofre de backup WORM + GRS para 1000 GB.",
+      "responsible": "Segurança da Informação / Infra",
+      "status": "Pendente",
+      "history": "[2026-12-11] Recomendação obrigatória de governança e proteção contra ransomware."
+    },
+    {
+      "code": "7.04",
+      "strategy": "Mitigar — Cache de Borda (CDN)",
+      "description": "Implantar Azure Front Door / CDN para cache agressivo de assets e reduzir os 2 TB/mês de tráfego Egress.",
+      "responsible": "Engenharia DevOps",
+      "status": "Pendente",
+      "history": "[2026-12-11] Mapeado na análise de rede do Cloud Sizing."
+    },
+    {
+      "code": "7.03",
+      "strategy": "Mitigar — Tiering de Storage",
+      "description": "Aplicar Lifecycle Management movendo backups antigos para Cool/Archive Blob Storage e restringir SSD Premium ao banco.",
+      "responsible": "Engenharia Cloud",
+      "status": "Pendente",
+      "history": "[2026-12-11] Otimização dos 6 TB totais provisionados."
     },
     {
       "code": "1.03",
-      "strategy": "Risco aceito — nenhuma ação",
-      "description": "",
-      "responsible": "",
+      "strategy": "Mitigar — Políticas Automatizadas",
+      "description": "Aplicar Azure Policy para restringir SKUs, exigir Tags obrigatórias e configurar alertas de anomalia no Cost Management.",
+      "responsible": "Governança de TI",
       "status": "Pendente",
-      "history": ""
+      "history": "[2026-12-11] Diretriz de governança contínua."
     },
     {
-      "code": "1.04",
-      "strategy": "Risco aceito — nenhuma ação",
-      "description": "",
-      "responsible": "",
+      "code": "8.02",
+      "strategy": "Mitigar — Plano de Cutover",
+      "description": "Executar ensaio de migração dos 1000 GB de PostgreSQL/MySQL com replicação contínua (CDC) para minimizar janela de indisponibilidade.",
+      "responsible": "DBA / Líder de Migração",
       "status": "Pendente",
-      "history": ""
-    },
-    {
-      "code": "2.01",
-      "strategy": "Risco aceito — nenhuma ação",
-      "description": "",
-      "responsible": "",
-      "status": "Pendente",
-      "history": ""
-    },
-    {
-      "code": "2.02",
-      "strategy": "Risco aceito — nenhuma ação",
-      "description": "",
-      "responsible": "",
-      "status": "Pendente",
-      "history": ""
-    },
-    {
-      "code": "2.03",
-      "strategy": "Risco aceito — nenhuma ação",
-      "description": "",
-      "responsible": "",
-      "status": "Pendente",
-      "history": ""
-    },
-    {
-      "code": "2.04",
-      "strategy": "Risco aceito — nenhuma ação",
-      "description": "",
-      "responsible": "",
-      "status": "Pendente",
-      "history": ""
-    },
-    {
-      "code": "2.05",
-      "strategy": "Risco aceito — nenhuma ação",
-      "description": "",
-      "responsible": "",
-      "status": "Pendente",
-      "history": ""
-    },
-    {
-      "code": "2.06",
-      "strategy": "Risco aceito — nenhuma ação",
-      "description": "",
-      "responsible": "",
-      "status": "Pendente",
-      "history": ""
-    },
-    {
-      "code": "2.07",
-      "strategy": "Risco aceito — nenhuma ação",
-      "description": "",
-      "responsible": "",
-      "status": "Pendente",
-      "history": ""
-    },
-    {
-      "code": "4.04",
-      "strategy": "Ação registrada na planilha",
-      "description": "A fase V -  busca batch do score Serasa está em atraso e o usuário ciente do problema, portanto , o processo atual continuará sendo executado.",
-      "responsible": "",
-      "status": "Pendente",
-      "history": ""
-    },
-    {
-      "code": "6.02",
-      "strategy": "Ação registrada na planilha",
-      "description": "Mudança no cronograma inicial e alteração na data de entrega.",
-      "responsible": "",
-      "status": "Pendente",
-      "history": ""
-    },
-    {
-      "code": "9.01",
-      "strategy": "Ação registrada na planilha",
-      "description": "Alteração no gerente do projeto",
-      "responsible": "",
-      "status": "Pendente",
-      "history": ""
-    },
-    {
-      "code": "9.03",
-      "strategy": "Ação registrada na planilha",
-      "description": "Alteração no Gerente Projeto",
-      "responsible": "",
-      "status": "Pendente",
-      "history": ""
-    },
-    {
-      "code": "9.06",
-      "strategy": "Ação registrada na planilha",
-      "description": "Alteração no Gerente Projeto",
-      "responsible": "",
-      "status": "Pendente",
-      "history": ""
-    },
-    {
-      "code": "10.03",
-      "strategy": "Ação registrada na planilha",
-      "description": "Alterar o prazo de entrega ou contração de um especialista",
-      "responsible": "",
-      "status": "Pendente",
-      "history": ""
-    },
-    {
-      "code": "11.01",
-      "strategy": "Mitigação não possível",
-      "description": "Recadastrado dos dados",
-      "responsible": "",
-      "status": "Pendente",
-      "history": ""
-    },
-    {
-      "code": "11.02",
-      "strategy": "Mitigação não possível",
-      "description": "Envio da dados novamente",
-      "responsible": "",
-      "status": "Pendente",
-      "history": ""
+      "history": "[2026-12-11] Planejamento de cutover 24x7."
     }
   ]
 }
